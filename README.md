@@ -14,6 +14,8 @@ Trabalho acadêmico escrito por três pessoas, cada uma com seu agente de IA.
 |---|---|
 | [PLANO.md](PLANO.md) | Tema, objetivos, responsáveis, prazos e decisões do grupo |
 | [AGENTS.md](AGENTS.md) | Regras que todos os agentes de IA seguem |
+| [tarefas/](tarefas/README.md) | O que há para fazer, quem está fazendo e as notas de passagem |
+| `scripts/equipe.py` | Lista e reserva tarefas; confere citações |
 | `texto/` | O trabalho, um arquivo por seção |
 | `referencias/referencias.bib` | Todas as fontes citadas |
 | `referencias/fichamentos/` | Um fichamento por fonte lida |
@@ -23,36 +25,22 @@ Trabalho acadêmico escrito por três pessoas, cada uma com seu agente de IA.
 
 ## Como trabalhar
 
-1. Confira no [PLANO.md](PLANO.md) qual seção é sua.
-2. Atualize sua cópia e crie um branch para a tarefa:
+O trabalho é dividido em tarefas pequenas, na pasta [tarefas/](tarefas/README.md). Você pode rodar os comandos ou pedir ao seu agente, por exemplo: "pegue a tarefa 002 para mim".
+
+1. Veja o que está livre e reserve uma tarefa (precisa de Python 3.10 ou mais novo):
 
    ```
-   git switch main
-   git pull
-   git switch -c ana/introducao-contexto
+   python scripts/equipe.py listar
+   python scripts/equipe.py pegar 002 Ana
    ```
 
-3. Trabalhe com seu agente. Abra-o na raiz do repositório, para que ele leia as regras.
-4. Leia tudo o que o agente escreveu e confira cada citação na fonte original.
-5. Envie e abra um pull request no GitHub:
+2. Trabalhe com seu agente. Abra-o na raiz do repositório, para que ele leia as regras.
+3. Leia tudo o que o agente escreveu e confira cada citação na fonte original.
+4. Preencha a **Passagem** no arquivo da tarefa, mude para `situacao: concluida` e rode `python scripts/equipe.py verificar`.
+5. Faça commit, envie com `git push` e abra um pull request no GitHub.
+6. Outra pessoa do grupo revisa, faz o merge e apaga o branch.
 
-   ```
-   git add texto/01-introducao.md
-   git commit -m "Introdução: contextualiza o problema"
-   git push -u origin ana/introducao-contexto
-   ```
-
-6. Outra pessoa do grupo revisa e aprova. Só então o branch entra na `main`.
-
-### Branches
-
-- `main` guarda só texto revisado. Ninguém escreve direto nela.
-- Cada tarefa tem um branch, com o nome `pessoa/secao-tarefa`: `ana/introducao-contexto`, `bruno/metodologia-coleta`.
-- Cada branch é de uma pessoa e do agente dela. Dois agentes não trabalham no mesmo branch.
-- O branch dura poucos dias. Depois do merge, apague-o e crie outro a partir da `main` atualizada.
-- Mudanças no `PLANO.md` vão em um pull request próprio, para chegarem logo aos outros agentes.
-
-Prefira pull requests pequenos: são mais fáceis de revisar e geram menos conflitos.
+Ninguém escreve direto na `main`, e cada branch é de uma pessoa e do agente dela.
 
 ## Agentes de IA
 

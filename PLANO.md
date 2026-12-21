@@ -18,16 +18,16 @@ Preencham juntos antes de começar a escrever. Os agentes usam este arquivo como
 
 ## Seções
 
-Cada seção tem uma única pessoa responsável. Situação: a fazer, em escrita, em revisão ou pronta.
+Cada seção tem uma única pessoa responsável. O andamento fica em [tarefas/](tarefas/README.md).
 
-| Arquivo em `texto/` | Responsável | Revisão | Prazo | Situação |
-|---|---|---|---|---|
-| `00-resumo.md` | [ ] | [ ] | [ ] | a fazer |
-| `01-introducao.md` | [ ] | [ ] | [ ] | a fazer |
-| `02-referencial-teorico.md` | [ ] | [ ] | [ ] | a fazer |
-| `03-metodologia.md` | [ ] | [ ] | [ ] | a fazer |
-| `04-resultados-discussao.md` | [ ] | [ ] | [ ] | a fazer |
-| `05-conclusao.md` | [ ] | [ ] | [ ] | a fazer |
+| Arquivo em `texto/` | Responsável | Revisão | Prazo |
+|---|---|---|---|
+| `00-resumo.md` | [ ] | [ ] | [ ] |
+| `01-introducao.md` | [ ] | [ ] | [ ] |
+| `02-referencial-teorico.md` | [ ] | [ ] | [ ] |
+| `03-metodologia.md` | [ ] | [ ] | [ ] |
+| `04-resultados-discussao.md` | [ ] | [ ] | [ ] |
+| `05-conclusao.md` | [ ] | [ ] | [ ] |
 
 ## Glossário
 

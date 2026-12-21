@@ -6,12 +6,14 @@ Este repositório contém um trabalho acadêmico em português do Brasil, escrit
 
 1. Leia o `PLANO.md`: tema, objetivos, responsáveis e decisões.
 2. Descubra para qual integrante você trabalha. Se não estiver claro, pergunte.
-3. Confirme que o branch atual não é o `main`. Se for, atualize-o e crie um branch `pessoa/secao-tarefa` (ex.: `ana/introducao-contexto`). Não trabalhe em branch de outra pessoa.
-4. Leia as outras seções de `texto/` relacionadas à tarefa, para manter termos e argumentos coerentes.
+3. Trabalhe sempre dentro de uma tarefa. Rode `python scripts/equipe.py listar` e, com a concordância da pessoa, `python scripts/equipe.py pegar NNN Nome`. O comando cria o branch `tarefa/NNN` e o envia ao GitHub. Se a tarefa já tiver dono, não a contorne.
+4. Leia o arquivo da tarefa e a **Passagem** das tarefas de que ela depende.
+5. Leia as outras seções de `texto/` relacionadas à tarefa, para manter termos e argumentos coerentes.
 
 ## Limites
 
-- Edite somente as seções da pessoa para quem você trabalha. Se notar um problema em outra seção, avise a pessoa em vez de corrigir.
+- Edite somente os arquivos listados em `arquivos` na tarefa, o próprio arquivo da tarefa e, quando precisar, `referencias/`. Se notar um problema em outro lugar, avise a pessoa em vez de corrigir.
+- Não trabalhe em branch de outra pessoa.
 - Não altere tema, objetivos, metodologia, responsáveis ou decisões no `PLANO.md` sem pedido explícito.
 - Não reescreva nem reformate trechos fora do que foi pedido.
 - Não faça push direto na `main`, não use `push --force` e não aprove nem faça merge de pull requests.
@@ -44,6 +46,7 @@ Este repositório contém um trabalho acadêmico em português do Brasil, escrit
 
 ## Ao terminar
 
-- Verifique se toda chave citada existe no `.bib`.
+- Confira os critérios de aceite, preencha a **Passagem** e mude a tarefa para `situacao: concluida`. Escreva a passagem para quem não viu esta conversa.
+- Rode `python scripts/equipe.py verificar` e corrija os erros. Nunca invente uma fonte ou um fichamento para eliminar um erro.
 - Diga à pessoa o que mudou, quais marcadores restaram e o que ela precisa conferir.
-- Faça commit só quando a pessoa pedir, com mensagem em português: `Seção: o que mudou`.
+- Fora a reserva da tarefa, faça commit e push só quando a pessoa pedir, com mensagem em português: `Seção: o que mudou`.
