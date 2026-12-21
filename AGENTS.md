@@ -19,6 +19,19 @@ Faça isto no início de cada sessão, antes de ler ou mudar qualquer arquivo, e
 4. Leia o arquivo da tarefa e a **Passagem** das tarefas de que ela depende.
 5. Leia as outras seções de `texto/` relacionadas à tarefa, para manter termos e argumentos coerentes.
 
+## Quando não há tarefa para o pedido
+
+Não comece a escrever sem tarefa nem encaixe o pedido em uma tarefa que trata de outra coisa. Crie uma:
+
+1. Proponha à pessoa o título, os arquivos, as dependências e os critérios de aceite. Só siga com a concordância dela.
+2. A partir da `main` atualizada, crie um branch `nome/nova-tarefa-NNN`, com o próximo número livre. Dentro da tarefa `001`, use o próprio branch `tarefa/001`.
+3. Copie `tarefas/_modelo.md` para `tarefas/NNN-titulo-curto.md` e preencha. Deixe `responsavel` vazio e `situacao: aberta`.
+4. Confira se nenhuma outra tarefa aberta edita os mesmos arquivos. Se houver, faça uma depender da outra.
+5. Rode `python scripts/equipe.py verificar` e, com a autorização da pessoa, faça commit e push.
+6. Peça à pessoa que abra o pull request e faça o merge. A tarefa só pode ser reservada com `pegar` depois de estar na `main`.
+
+Prefira tarefas pequenas, que uma pessoa consiga revisar de uma vez.
+
 ## Limites
 
 - Edite somente os arquivos listados em `arquivos` na tarefa, o próprio arquivo da tarefa e, quando precisar, `referencias/`. Se notar um problema em outro lugar, avise a pessoa em vez de corrigir.
