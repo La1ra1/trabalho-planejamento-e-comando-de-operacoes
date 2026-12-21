@@ -2,6 +2,15 @@
 
 Este repositório contém um trabalho acadêmico em português do Brasil, escrito por três pessoas. Cada uma usa seu próprio agente, e os agentes não veem as conversas uns dos outros. O que os outros precisam saber deve estar nos arquivos.
 
+## Atualizar antes de tudo
+
+Faça isto no início de cada sessão, antes de ler ou mudar qualquer arquivo, e de novo antes de abrir o pull request:
+
+1. Rode `git status`. Se houver alterações sem commit, pergunte à pessoa o que fazer com elas. Não as descarte.
+2. Na `main`, rode `git pull`.
+3. Em um branch `tarefa/NNN`, rode `git pull` e depois `git merge origin/main`, para receber o que os outros já concluíram.
+4. Se a atualização falhar ou der conflito, pare e avise a pessoa. Não continue com uma versão antiga.
+
 ## Antes de escrever
 
 1. Leia o `PLANO.md`: tema, objetivos, responsáveis e decisões.
@@ -49,4 +58,4 @@ Este repositório contém um trabalho acadêmico em português do Brasil, escrit
 - Confira os critérios de aceite, preencha a **Passagem** e mude a tarefa para `situacao: concluida`. Escreva a passagem para quem não viu esta conversa.
 - Rode `python scripts/equipe.py verificar` e corrija os erros. Nunca invente uma fonte ou um fichamento para eliminar um erro.
 - Diga à pessoa o que mudou, quais marcadores restaram e o que ela precisa conferir.
-- Fora a reserva da tarefa, faça commit e push só quando a pessoa pedir, com mensagem em português: `Seção: o que mudou`.
+- Fora a reserva da tarefa e a atualização com a `main`, faça commit e push só quando a pessoa pedir, com mensagem em português: `Seção: o que mudou`.

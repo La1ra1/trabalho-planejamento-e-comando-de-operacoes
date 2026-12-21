@@ -34,7 +34,7 @@ O trabalho é dividido em tarefas pequenas, na pasta [tarefas/](tarefas/README.m
    python scripts/equipe.py pegar 002 Ana
    ```
 
-2. Trabalhe com seu agente. Abra-o na raiz do repositório, para que ele leia as regras.
+2. Trabalhe com seu agente. Abra-o na raiz do repositório, para que ele leia as regras. Ao retomar uma tarefa em outro dia, atualize antes com `git pull` e `git merge origin/main`; o agente também é instruído a fazer isso.
 3. Leia tudo o que o agente escreveu e confira cada citação na fonte original.
 4. Preencha a **Passagem** no arquivo da tarefa, mude para `situacao: concluida` e rode `python scripts/equipe.py verificar`.
 5. Faça commit, envie com `git push` e abra um pull request no GitHub.
