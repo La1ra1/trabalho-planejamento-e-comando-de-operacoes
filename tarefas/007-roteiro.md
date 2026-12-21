@@ -1,7 +1,7 @@
 ---
 titulo: Revisão final e roteiro da apresentação
 situacao: aberta
-responsavel:
+responsavel: Lauro
 revisor:
 depende: 003, 004, 005, 006
 arquivos: texto
