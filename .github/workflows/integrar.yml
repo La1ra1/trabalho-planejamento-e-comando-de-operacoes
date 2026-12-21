@@ -1,0 +1,52 @@
+# Abre o pull request e faz o merge sozinho quando a tarefa é marcada como concluída.
+# Exige, no GitHub: Settings > Actions > General > Workflow permissions >
+# "Allow GitHub Actions to create and approve pull requests".
+name: Integrar tarefa
+on:
+  push:
+    branches: ['tarefa/*']
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: integrar-${{ github.ref }}
+jobs:
+  integrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      BRANCH: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Conferir a tarefa
+        id: tarefa
+        run: python3 scripts/equipe.py pronta "${BRANCH#tarefa/}"
+      - name: Testar a junção com a main
+        if: steps.tarefa.outputs.pronta == 'sim'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-edit origin/main
+          python3 scripts/equipe.py verificar
+      - name: Abrir o pull request e fazer o merge
+        if: steps.tarefa.outputs.pronta == 'sim'
+        env:
+          TITULO: ${{ steps.tarefa.outputs.titulo }}
+          ARQUIVO: ${{ steps.tarefa.outputs.arquivo }}
+        run: |
+          pr=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+          if [ -z "$pr" ]; then
+            gh pr create --base main --head "$BRANCH" --title "$TITULO" --body-file "$ARQUIVO"
+            pr=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number')
+          fi
+          # O GitHub leva alguns segundos para calcular se há conflito.
+          for i in 1 2 3 4 5; do
+            gh pr merge "$pr" --merge --delete-branch --match-head-commit "$GITHUB_SHA" && exit 0
+            sleep 5
+          done
+          echo "::error::O merge não foi feito. Veja o motivo acima e no pull request $pr."
+          exit 1
