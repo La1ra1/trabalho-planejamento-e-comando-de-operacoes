@@ -16,15 +16,15 @@ Os agentes usam este arquivo como contexto. Mudanças aqui precisam da concordâ
 
 **Equipe:** cadetes Prata, Israel, Danilo, Brescovit, Feio, Wilner e Lauro.
 
-Por enquanto, Lauro edita todas as partes, com um agente de IA por tarefa. Os demais preparam o conteúdo com quem edita, revisam e apresentam. Distribuição proposta, a confirmar com o grupo. O andamento fica em [tarefas/](tarefas/README.md).
+Todas as partes têm um rascunho e estão abertas para revisão. Quem reserva a tarefa edita a parte, com seu agente de IA. Distribuição proposta, a confirmar com o grupo. O andamento fica em [tarefas/](tarefas/README.md).
 
 | Parte | Arquivo em `texto/` | Tarefa | Prepara e apresenta | Edita |
 |---|---|---|---|---|
-| Situação inicial | `01-situacao-inicial.md` | 003 | Prata | Lauro |
-| Evolução 01 | `02-evolucao-1.md` | 004 | Israel | Lauro |
-| Evolução 02: comando e objetivos | `03-evolucao-2-comando.md` | 005 | Danilo e Brescovit | Lauro |
-| Evolução 02: ações e informação | `04-evolucao-2-acoes.md` | 006 | Feio e Wilner | Lauro |
-| Abertura, fechamento e roteiro | `05-roteiro.md` | 007 | Lauro | Lauro |
+| Situação inicial | `01-situacao-inicial.md` | 003 | Prata | quem reservar |
+| Evolução 01 | `02-evolucao-1.md` | 004 | Israel | quem reservar |
+| Evolução 02: comando e objetivos | `03-evolucao-2-comando.md` | 005 | Danilo e Brescovit | quem reservar |
+| Evolução 02: ações e informação | `04-evolucao-2-acoes.md` | 006 | Feio e Wilner | quem reservar |
+| Abertura, fechamento e roteiro | `05-roteiro.md` | 007 | Lauro | quem reservar |
 
 Cada parte é revisada por alguém que não a preparou nem editou.
 

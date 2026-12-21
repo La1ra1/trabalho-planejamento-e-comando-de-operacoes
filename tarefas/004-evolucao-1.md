@@ -1,22 +1,24 @@
 ---
 titulo: Evolução 01: moradia nos fundos
-situacao: concluida
-responsavel: Lauro
+situacao: aberta
+responsavel:
 revisor:
-depende: 001, 003
+depende: 001
 arquivos: texto/02-evolucao-1.md
 ---
 
 ## Objetivo
 
+**Já existe um rascunho em `texto/02-evolucao-1.md`.** Revise, corrija e complete a partir dele, sem recomeçar do zero.
+
 Mostrar o que muda com a descoberta da moradia dos fundos e indicar a informação mais urgente.
 
 ## Critérios de aceite
 
-- [x] Compara antes e depois: risco, objetivos, missões e apoio
-- [x] Usa só os meios que já estão no local para as missões imediatas
-- [x] Indica **uma** informação mais urgente e justifica
-- [x] Nada foi acrescentado ao enunciado; o que é inferência aparece como inferência
+- [ ] Compara antes e depois: risco, objetivos, missões e apoio
+- [ ] Usa só os meios que já estão no local para as missões imediatas
+- [ ] Indica **uma** informação mais urgente e justifica
+- [ ] Nada foi acrescentado ao enunciado; o que é inferência aparece como inferência
 
 ## Ponto de partida
 
@@ -28,11 +30,17 @@ Sugestões sem consulta a manual. Confirme na doutrina, corrija ou descarte. [FO
 - **Apoio:** reforçar salvamento, meios de arrombamento, água e ambulâncias, avisando que pode haver bebê, crianças e idosos.
 - **Informação mais urgente:** se há pessoas na moradia dos fundos, em que ponto estão e por onde alcançá-las. Disso depende o emprego da pouca água e do pessoal.
 
+## Situação do rascunho
+
+- **Feito:** o que muda em risco, objetivos, missões e apoio, e a informação mais urgente.
+- **Decisões tomadas e motivo:** salvamento à frente; entrada só com ordem e condições; NG-3 pela soma do decreto.
+- **A resolver nesta revisão:** confirmar a suposição de duas guarnições e se o caso é em Belém ou no interior.
+
 ## Passagem
 
 Preencher antes do pull request, para quem vier depois.
 
-- **Feito:** o que muda em risco, objetivos, missões e apoio, e a informação mais urgente.
-- **Decisões tomadas e motivo:** salvamento à frente; entrada só com ordem e condições; NG-3 pela soma do decreto.
-- **Pendências e dúvidas:** rascunho para o grupo revisar; confirmar a suposição de duas guarnições e se o caso é em Belém ou no interior.
-- **Afeta outras tarefas:** a Evolução 02 já começa em NG-3.
+- **Feito:**
+- **Decisões tomadas e motivo:**
+- **Pendências e dúvidas:**
+- **Afeta outras tarefas:**
