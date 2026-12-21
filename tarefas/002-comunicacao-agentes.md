@@ -1,7 +1,7 @@
 ---
 titulo: Diretrizes de comunicação entre os agentes
 situacao: aberta
-responsavel:
+responsavel: Lauro
 revisor:
 depende:
 arquivos: AGENTS.md
