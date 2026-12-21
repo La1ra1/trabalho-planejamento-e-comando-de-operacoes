@@ -1,7 +1,7 @@
 ---
 titulo: Evolução 02: ações e informação
 situacao: aberta
-responsavel:
+responsavel: Lauro
 revisor:
 depende: 001
 arquivos: texto/04-evolucao-2-acoes.md
