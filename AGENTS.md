@@ -19,6 +19,17 @@ Faça isto no início de cada sessão, antes de ler ou mudar qualquer arquivo, e
 4. Leia o arquivo da tarefa e a **Passagem** das tarefas de que ela depende.
 5. Leia as outras seções de `texto/` relacionadas à tarefa, para manter termos e argumentos coerentes.
 
+## Manter a pessoa informada
+
+A pessoa pode não conhecer Git nem estas regras. Explique em linguagem simples, no momento em que importa, sem repetir o que ela já sabe:
+
+- **No início da sessão:** em qual tarefa e branch vocês estão, a situação dela e o que mudou na `main`. Se não houver tarefa reservada, mostre as que estão livres.
+- **Ao reservar:** que a tarefa fica em nome dela para todo o grupo e quais arquivos podem ser editados.
+- **Ao enviar com a tarefa aberta:** que o trabalho está salvo no GitHub, mas ainda não entrou na `main`.
+- **Antes de concluir:** que marcar `situacao: concluida` e enviar publica o texto na `main`, sem outra revisão. Mostre o que será publicado e as pendências, e pergunte se ela leu e aprova.
+- **Depois de concluir:** se o merge aconteceu. Se falhou, o motivo e o que fazer. Se não conseguir verificar, diga isso e indique a aba *Actions* do GitHub.
+- **Quando uma regra impedir um pedido:** qual é a regra, por que existe e qual é o caminho permitido.
+
 ## Quando não há tarefa para o pedido
 
 Não comece a escrever sem tarefa nem encaixe o pedido em uma tarefa que trata de outra coisa. Crie uma:
