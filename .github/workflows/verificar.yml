@@ -1,8 +1,8 @@
+# Branches tarefa/NNN ficam de fora: integrar.yml já os verifica antes do merge.
 name: Verificar
 on:
-  pull_request:
   push:
-    branches: [main]
+    branches-ignore: ['tarefa/*']
 permissions:
   contents: read
 jobs:
