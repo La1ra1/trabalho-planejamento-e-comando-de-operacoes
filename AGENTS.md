@@ -4,7 +4,7 @@ Este repositório contém um trabalho acadêmico em português do Brasil, escrit
 
 ## Atualizar antes de tudo
 
-Faça isto no início de cada sessão, antes de ler ou mudar qualquer arquivo, e de novo antes de abrir o pull request:
+Faça isto no início de cada sessão, antes de ler ou mudar qualquer arquivo, e de novo antes de concluir a tarefa:
 
 1. Rode `git status`. Se houver alterações sem commit, pergunte à pessoa o que fazer com elas. Não as descarte.
 2. Na `main`, rode `git pull`.
@@ -55,7 +55,8 @@ Faça isto no início de cada sessão, antes de ler ou mudar qualquer arquivo, e
 
 ## Ao terminar
 
-- Confira os critérios de aceite, preencha a **Passagem** e mude a tarefa para `situacao: concluida`. Escreva a passagem para quem não viu esta conversa.
+- Confira os critérios de aceite e preencha a **Passagem**, escrita para quem não viu esta conversa.
+- Marcar `situacao: concluida` e enviar faz o merge automático na `main`. Só marque depois que a pessoa disser que leu e aprovou o texto.
 - Rode `python scripts/equipe.py verificar` e corrija os erros. Nunca invente uma fonte ou um fichamento para eliminar um erro.
 - Diga à pessoa o que mudou, quais marcadores restaram e o que ela precisa conferir.
 - Fora a reserva da tarefa e a atualização com a `main`, faça commit e push só quando a pessoa pedir, com mensagem em português: `Seção: o que mudou`.

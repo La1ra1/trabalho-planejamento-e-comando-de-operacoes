@@ -3,7 +3,9 @@
   python scripts/equipe.py listar            mostra as tarefas e quem está com cada uma
   python scripts/equipe.py pegar 002 Ana     reserva a tarefa 002 para Ana
   python scripts/equipe.py verificar         confere citações, fontes e tarefas
+  python scripts/equipe.py pronta 002        diz se a tarefa pode ir para a main (usado pelo GitHub)
 """
+import os
 import re
 import subprocess
 import sys
@@ -104,6 +106,31 @@ def pegar(num, pessoa):
     print(f"Leia {t['caminho']} e edite somente: {t.get('arquivos', '')}")
 
 
+def pronta(num):
+    """Aprova a integração se a tarefa está concluída e só mexeu no que podia."""
+    original = next((t for t in tarefas_da_main() if t["id"] == num), None)
+    if not original:
+        sys.exit(f"A tarefa {num} não existe na main.")
+    caminho = original["caminho"]
+    if not (RAIZ / caminho).exists():
+        sys.exit(f"{caminho} foi apagado ou renomeado neste branch.")
+    atual = ler_tarefa(caminho, (RAIZ / caminho).read_text(encoding="utf-8"))
+    saida = {"pronta": "nao"}
+    if atual.get("situacao") == "concluida":
+        # Os limites vêm da main, para o próprio branch não poder ampliá-los.
+        permitidos = [a.rstrip("/") for a in original["arquivos_lista"]] + [caminho, "referencias"]
+        mudados = git("diff", "--name-only", "--no-renames", "origin/main...HEAD").stdout.splitlines()
+        fora = [m for m in mudados if not any(m == p or m.startswith(p + "/") for p in permitidos)]
+        if fora:
+            sys.exit(f"A tarefa {num} alterou arquivos que não são dela:\n  " + "\n  ".join(fora))
+        saida = {"pronta": "sim", "arquivo": caminho,
+                 "titulo": f"Tarefa {num}: {atual.get('titulo', '')}"}
+    print("Pronta para integrar." if saida["pronta"] == "sim" else "Ainda aberta: nada a integrar.")
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+            f.writelines(f"{k}={v}\n" for k, v in saida.items())
+
+
 def verificar():
     erros, avisos = [], []
     fich = RAIZ / "referencias" / "fichamentos"
@@ -177,6 +204,8 @@ if __name__ == "__main__":
             listar()
         case ["pegar", num, pessoa] if re.fullmatch(r"\d{3}", num):
             pegar(num, pessoa)
+        case ["pronta", num] if re.fullmatch(r"\d{3}", num):
+            pronta(num)
         case ["verificar"]:
             verificar()
         case _:

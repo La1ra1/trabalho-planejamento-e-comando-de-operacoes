@@ -36,9 +36,8 @@ O trabalho é dividido em tarefas pequenas, na pasta [tarefas/](tarefas/README.m
 
 2. Trabalhe com seu agente. Abra-o na raiz do repositório, para que ele leia as regras. Ao retomar uma tarefa em outro dia, atualize antes com `git pull` e `git merge origin/main`; o agente também é instruído a fazer isso.
 3. Leia tudo o que o agente escreveu e confira cada citação na fonte original.
-4. Preencha a **Passagem** no arquivo da tarefa, mude para `situacao: concluida` e rode `python scripts/equipe.py verificar`.
-5. Faça commit, envie com `git push` e abra um pull request no GitHub.
-6. Outra pessoa do grupo revisa, faz o merge e apaga o branch.
+4. Quando o texto estiver aprovado por você e pelo revisor, preencha a **Passagem** no arquivo da tarefa, mude para `situacao: concluida` e rode `python scripts/equipe.py verificar`.
+5. Faça commit e envie com `git push`. O GitHub abre o pull request, verifica, faz o merge na `main` e apaga o branch. Se algo falhar, o motivo aparece na aba *Actions*.
 
 Ninguém escreve direto na `main`, e cada branch é de uma pessoa e do agente dela.
 
