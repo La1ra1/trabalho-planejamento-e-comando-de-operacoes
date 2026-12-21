@@ -1,7 +1,7 @@
 ---
 titulo: Situação inicial
 situacao: aberta
-responsavel:
+responsavel: Lauro
 revisor:
 depende: 001
 arquivos: texto/01-situacao-inicial.md, texto/00-resumo.md, texto/01-introducao.md, texto/02-referencial-teorico.md, texto/03-metodologia.md, texto/04-resultados-discussao.md, texto/05-conclusao.md
