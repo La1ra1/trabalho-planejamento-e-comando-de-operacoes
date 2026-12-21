@@ -1,7 +1,7 @@
 ---
 titulo: Preencher o plano e criar as tarefas
 situacao: aberta
-responsavel:
+responsavel: Lauro
 revisor:
 depende:
 arquivos: PLANO.md, README.md, tarefas
