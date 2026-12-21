@@ -1,0 +1,16 @@
+# PDFs de terceiros (direitos autorais)
+referencias/pdfs/*
+!referencias/pdfs/README.md
+
+# Segredos e configurações pessoais dos agentes
+.env
+.env.*
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Arquivos temporários
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
