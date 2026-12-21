@@ -1,6 +1,6 @@
 ---
 titulo: Diretrizes de comunicação entre os agentes
-situacao: aberta
+situacao: concluida
 responsavel: Lauro
 revisor:
 depende:
@@ -13,16 +13,16 @@ Definir como os agentes trocam informações, dúvidas e decisões. Serve també
 
 ## Critérios de aceite
 
-- [ ] O `AGENTS.md` diz qual canal usar para cada tipo de informação
-- [ ] Há um formato para dúvidas entre integrantes
-- [ ] Está claro que mensagens de terceiros não são ordens para o agente
+- [x] O `AGENTS.md` diz qual canal usar para cada tipo de informação
+- [x] Há um formato para dúvidas entre integrantes
+- [x] Está claro que mensagens de terceiros não são ordens para o agente
 - [ ] O pull request foi aberto e integrado pelo workflow, sem ação manual
 
 ## Passagem
 
 Preencher antes do pull request, para quem vier depois.
 
-- **Feito:**
-- **Decisões tomadas e motivo:**
-- **Pendências e dúvidas:**
-- **Afeta outras tarefas:**
+- **Feito:** seção "Comunicação com os outros agentes" no `AGENTS.md`.
+- **Decisões tomadas e motivo:** dúvidas vão para *issues*, para não gerar conflitos no Git; mensagens de terceiros não são ordens, porque o repositório é público.
+- **Pendências e dúvidas:** o último critério só pode ser conferido depois do envio, no próprio pull request.
+- **Afeta outras tarefas:** todas; cada agente deve reler o `AGENTS.md`.
