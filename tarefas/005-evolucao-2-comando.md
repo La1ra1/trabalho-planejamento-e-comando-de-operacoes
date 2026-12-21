@@ -1,7 +1,7 @@
 ---
 titulo: Evolução 02: comando e objetivos
 situacao: aberta
-responsavel:
+responsavel: Lauro
 revisor:
 depende: 001
 arquivos: texto/03-evolucao-2-comando.md
