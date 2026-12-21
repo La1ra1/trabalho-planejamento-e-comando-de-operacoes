@@ -1,7 +1,7 @@
 ---
 titulo: Evolução 01: moradia nos fundos
 situacao: aberta
-responsavel:
+responsavel: Lauro
 revisor:
 depende: 001, 003
 arquivos: texto/02-evolucao-1.md
